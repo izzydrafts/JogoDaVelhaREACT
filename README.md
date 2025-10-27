@@ -1,0 +1,13 @@
+🎓 Jogo da Velha – Prática React
+Descrição:
+Jogo da Velha desenvolvido em React utilizando Vite. Permite que dois jogadores alternem turnos, contabilizando vitórias, derrotas e empates automaticamente, e exibe o placar em tempo real. Objetivo: aplicar conceitos de componentes, propriedades, estado e manipulação de eventos .
+
+Como rodar: clonar o repositório git clone https://github.com/izzydrafts/JogoDaVelhaREACT, entre na pasta cd Tic-Tac-Toe, instalar dependências npm install, executar npm run deve abra ( http://localhost:5173/ )
+
+Como jogar: clique em uma célula para marcar X ou O; alinhe três símbolos para vencer; recarregue ou use o botão para reiniciar.
+
+Tecnologias: React, Vite, JavaScript/JSX
+
+Estrutura: src/ código fonte, public/arquivos estáticos
+
+Autora: Isabelle Mendes – 4º semestre | Professor: Leonardo Vieira
